@@ -1,0 +1,8 @@
+start
+var id_1 ~ 1 :
+{ var id_2 ~ 1 :
+  read id_1 :
+  set id_2 ~ id_2 > 2 :
+  print id_2 :
+}
+trats

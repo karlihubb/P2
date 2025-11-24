@@ -1,0 +1,9 @@
+start
+var id_1 ~ 1 :
+{ var id_2 ~ 1 :
+  scan id_1 :
+  { var id_3 ~ 1 :
+  }
+  print x :
+}
+trats

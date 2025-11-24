@@ -1,0 +1,8 @@
+start
+var id_1 ~ 1
+    id_2 ~ 2 :
+{ read id_1 :
+  if [ id_1 > 0 ]
+    print id_1 :
+}
+trats

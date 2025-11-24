@@ -1,0 +1,6 @@
+start
+var id_1 ~ 0 :
+{ read id_1 :
+  print id_1 :
+}
+trats

@@ -1,0 +1,9 @@
+start
+var id_1 ~ 0
+    id_2 ~ 1 :
+{ read id_1 :
+  if [ id_1 <= 0 ]
+    if [ id_1 >= 10 * 10 ] 
+      print id_2 ;
+}
+trats

@@ -1,0 +1,20 @@
+// build artifacts
+*.o
+*.a
+*.so
+parser
+*.out
+
+// editor / OS
+.vscode/
+*.swp
+*~
+.DS_Store
+
+// private keys and env
+*.pem
+*.key
+.env
+
+# tokens
+*.token
